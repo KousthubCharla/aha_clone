@@ -1,0 +1,441 @@
+            *{ 
+                margin:0px;
+                border:0px;
+                box-sizing:border-box;
+            }
+            ::selection{
+                color:whitesmoke;
+                background-color:lightskyblue;
+            }
+            .main{
+                padding-top:10px;
+                border:2px outset gold;
+                border-radius:10px;
+                width:1510px;
+                height:auto;
+            }
+            .a1{
+                 position:fixed;
+                 top:0px;
+                 background-color: white;
+                 padding-right:18px;
+                 border-top-left-radius:10px;
+                 border-top-right-radius:10px;
+                 border-top:2px inset gold;
+                 
+              }
+
+            #nav-bg{
+                padding:20px;
+            }
+            #nav-bg:hover{
+                color:red;
+                box-shadow:0px 0px 5px 3px silver;
+                border-radius: 20px;
+                border:1.5px outset gold;
+            }
+            #nav-bg:active{
+                background-color:gold;
+                box-shadow:0px 0px 5px 3px orange;
+                border:1.5px outset gold;
+            }
+
+
+            .nav-bg:hover{
+                color:red;
+                box-shadow:0px 0px 5px 3px silver;
+                border-radius: 20px;
+                border:1.5px outset gold;
+            }
+            .nav-bg:active{
+                background-color:gold;
+                box-shadow:0px 0px 5px 3px orange;
+                border:1.5px outset gold;
+            }
+            
+
+            #nav-content{
+                text-decoration:none;
+                color:black;
+            }
+            #nav-content:hover{
+                color:red;
+            }
+            #nav-content:active{
+                color:blue;
+            }
+
+            
+
+            #search:focus{
+                color:black;
+                font-weight: bold;
+            }
+            #search:hover{
+                box-shadow:0px 0px 5px 3px silver;
+            }
+
+            #search-icon:hover{
+                box-shadow:0px 0px 5px 3px silver;
+                border-radius: 20px;
+                border:1.5px outset gold;
+            }
+            #search-icon:active{
+                background-color:gold;
+                box-shadow:0px 0px 5px 3px orange;
+                border:1.5px outset gold;
+            }
+
+
+            #subscribe-button{
+                padding:10px 15px 10px 15px ; border-radius:20px; border:2px solid gold; color:white; background-color: rgb(255, 102, 0); font-weight:bold;cursor:pointer;
+            }
+            #subscribe-button:hover{
+                background-color:white;
+                color:red;
+                box-shadow: 0px 0px 5px 3px silver;
+            }
+            #subscribe-button:active{
+                color:blue;
+                background-color: yellow;
+            }
+
+            #user{
+                width:45px;cursor:pointer;border-radius:50%;
+
+            }
+            #user:hover{
+                box-shadow: 0px 0px 5px 5px silver;
+            }
+
+
+            .a2{
+                width:1507px;
+                height:750px;
+                background-image: url(assets/aha.webp);
+                background-repeat:repeat-x;
+                background-size:contain;
+                background-attachment: scroll;;
+            }
+
+            #dragon{
+                width:1507px;
+                height:auto;
+            }
+            #b1{
+                display:inline-block;
+                
+                margin:20px 0px 20px 40px;
+            }
+            
+            #b2{
+                width:200px;
+                border-radius:15px;
+                border:3px outset silver;
+                cursor:pointer;
+            }
+            #b2:hover{
+                box-shadow: 0px 0px 9px 10px silver;
+            }
+            #b2:active{
+                box-shadow: 0px 0px 9px 10px orange
+            }
+
+
+
+            #b3{
+                text-align: center;
+                padding-top:10px;
+            }
+            #b3:hover{
+                border-radius:15px; 
+                box-shadow: 0px 0px 9px 10px silver;
+                padding-bottom:7px;
+                color:orangered;
+            }
+            #b3:active{
+                color:blue;
+                box-shadow: 0px 0px 9px 10px orange;
+            }
+            
+            #c1{
+                width:150px;
+                height:auto;
+                border-radius:50%;
+                margin:30px 30px;
+                border:3px inset gold;
+                cursor:pointer;
+            }
+            #c1:hover{
+                    box-shadow: 0px 0px 9px 10px silver;
+            }
+            #c1:active{
+                box-shadow: 0px 0px 9px 10px orange;
+            }
+
+
+
+            .a4{
+                margin-left:140px;
+                border:4px double gold;
+                margin-right:150px;
+            }
+            .a5{
+                width:900px;
+                height:auto;
+                border:4px outset gold;
+                margin-left:auto;
+                margin-right:auto;
+                margin-top:40px;
+                text-align:center;
+                background-image:url(assets/bg2.avif);
+                background-repeat:no-repeat;
+                background-size:cover;
+                border-radius: 10px;
+            }
+
+            #proceed{
+                border:2px inset silver; padding:10px 120px 10px 120px; font-size:16px; margin-top:10px; margin-bottom:10px;border-radius:15px; background-color: gold; font-weight:bold;color:white;
+                cursor: pointer;
+                
+            }
+            #proceed:hover{
+                color:red;
+                background-color:orange;
+            }
+
+
+            #signout{
+                text-decoration:underline;cursor:pointer;
+            }
+            #signout:hover{
+                color:red;
+            }
+            #signout:active{
+                color:blue;
+            }
+
+
+
+            #login{
+                margin-left:40px;text-decoration:underline;cursor:pointer;
+            }
+            #login:hover{
+                color:red;
+            }
+            #login:active{
+                color:blue;
+            }
+
+            .a6{
+                margin-left:180px;
+                margin-top:50px;
+                margin-bottom:50px;
+                
+            }
+            #g1{
+                text-align:center;
+                display:inline-block;
+                width:390px;
+                height:auto;
+                background-color:whitesmoke;
+                border:3px inset gold;
+                border-radius:10px;
+            }
+            .type-subscribe:hover{
+                color:red;
+                cursor:pointer;
+            }
+
+            #gold-subscribe-button{
+                background-color: gold;padding:10px 30px 10px 30px; border-radius:25px; border:2px inset gold;cursor:pointer;font-weight:bold;
+            }
+            #gold-subscribe-button:hover{
+                background-color:white;
+                color:red;
+                box-shadow: 0px 0px 5px 3px silver;
+            }
+            #gold-subscribe-button:active{
+                color:blue;
+                background-color: yellow;
+            }
+
+            #silver-subscribe-button{
+                background-color: silver;padding:10px 30px 10px 30px; border-radius:25px; border:2px inset gold;cursor:pointer;font-weight:bold;
+            }
+            #silver-subscribe-button:hover{
+                background-color:white;
+                color:red;
+                box-shadow: 0px 0px 5px 3px silver;
+            }
+            #silver-subscribe-button:active{
+                color:blue;
+                background-color: yellow;
+            }
+            #bronz-subscribe-button{
+                background-color:orange;padding:10px 30px 10px 30px; border-radius:25px; border:2px inset gold;cursor:pointer;font-weight:bold;
+            }
+            #bronz-subscribe-button:hover{
+                background-color:white;
+                color:red;
+                box-shadow: 0px 0px 5px 3px silver;
+            }
+            #bronz-subscribe-button:active{
+                color:blue;
+                background-color: yellow;
+            }
+
+
+
+            .f1{
+                background-color: aqua; 
+                padding:20px; 
+                font-size:30px;
+                font-weight:bold;
+                background-color:white;
+                text-align:left;
+                padding-left:400px;
+                border:4px inset silver;
+                margin:10px 0px 10px ;
+                border-radius:15px;
+            }
+            #f2{
+                font-size:15px;
+                font-weight:bold;
+                background-color:rgba(172, 255, 47, 0.307);
+                border:3px inset gold;
+                padding:20px;
+                text-align:center;
+                border-radius:15px;
+            }
+            #f2:hover{
+                box-shadow: 0px 0px 9px 10px silver;
+            }
+            #f2:active{
+                box-shadow: 0px 0px 9px 10px orange;
+            }
+            #f3{
+                background-color: aqua; 
+                padding:20px; 
+                font-size:25px;
+                font-weight:bold;
+                background-color:aliceblue;
+                text-align:left;
+                padding-left:400px;
+                border:2px inset gold;
+                margin:10px 50px 10px 50px;
+                border-radius:15px;
+            }
+            #f3:hover{
+                box-shadow: 0px 0px 9px 10px silver;
+            }
+            #f3:active{
+                box-shadow: 0px 0px 9px 10px orange;
+            }
+            .a7{
+                margin:10px 30px 30px 30px;
+            }
+            #h1heading{
+                margin-top:50px;
+                margin-bottom:20px;
+
+                color:orange;
+                text-align:center;
+            }
+    
+            .h1{
+                text-align:left;
+                background-color:bisque;
+                padding:10px 10px 10px 340px;
+                border:2px solid orange;
+                margin:30px 300px 30px 300px;
+                
+            }
+
+            .h1:hover{
+                box-shadow:0px 0px 5px 1px gold;
+                color:orange;
+            }
+            .h1:active{
+                color:blue;
+                background-color: white;
+                
+            }
+
+            #h4:hover{
+                box-shadow: 0px 0px 5px 4px silver;
+            }
+            #h4:focus{
+                box-shadow: 0px 0px 5px 4px orange;
+                color:BLACK;
+                font-weight:bold;
+
+            }
+
+
+            #final-caption{
+                border:2px inset orange;text-align:center;margin-top:10px;padding-top:10px;padding-bottom:10px;background-color:rgb(255, 102, 0) ;font-size:20px;border-radius:15px;color:white;
+            }
+            #final-caption:hover{
+                background-color:white;
+                color:red;
+                box-shadow: 0px 0px 5px 3px silver;
+            }
+            #final-caption:active{
+                color:blue;
+                background-color: yellow;
+            }
+
+            .final-submit{
+                border:2px inset orange;text-align:center;margin-top:10px;padding:6px 98px 6px 98px;background-color:rgb(255, 102, 0) ;font-size:20px;border-radius:15px;color:white;font-weight:bold;cursor:pointer;
+            }
+            .final-submit:hover{
+                background-color:white;
+                color:red;
+                box-shadow: 0px 0px 5px 3px silver;
+            }
+            .final-submit:active{
+                color:blue;
+                background-color: yellow;
+            }
+            .final-reset{
+                border:2px inset orange;text-align:center;margin-top:10px;padding:6px 98px 6px 98px;background-color:rgb(255, 102, 0) ;font-size:20px;border-radius:15px;font-weight:bold;color:white;cursor:pointer;
+            }
+            .final-reset:hover{
+                background-color:white;
+                color:red;
+                box-shadow: 0px 0px 5px 3px silver;
+            }
+            .final-reset:active{
+                color:blue;
+                background-color: yellow;
+            }
+
+
+
+            #j1{
+              text-align:center;
+            }
+           
+          
+            #social-media:hover{
+                 box-shadow: 0px 0px 9px 10px silver;
+            }
+            #social-media:active{
+                box-shadow: 0px 0px 9px 10px orange;
+            }
+
+
+            #language{
+                padding:10px 25px 10px 25px;margin:30px 0px 30px 50px;border:2px solid gray;
+
+            }
+            #language:hover{
+                box-shadow: 0px 0px 5px 4px gray;
+            }
+            #language:active{
+                box-shadow: 0px 0px 5px 4px gold;
+                color:red;
+
+            }
+            
